@@ -31,8 +31,8 @@ jobs:
     - name: Build Container Image Locally
       uses: docker/build-push-action@v5
       with:
-        context: ./src
-        file: ./src/Spcw.Platform.Api/Dockerfile
+        context: .
+        file: ./Spcw.Platform.Api/Dockerfile
         tags: spcw-api:${{ github.sha }}
         outputs: type=docker,dest=/tmp/spcw-api.tar
 
